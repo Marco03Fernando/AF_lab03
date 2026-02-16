@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>JS Callback</title>
+  </head>
+  <body>
+    <h2>JavaScript Callback</h2>
+    <button id="btn">Enter Name</button>
+
+    <script>
+      // callback function
+      function greeting(name) {
+        alert(`Hello, ${name}`);
+      }
+
+     
+      function processUserInput(callback) {
+        const name = prompt("Please enter your name:");
+        callback(name);
+      }
+
+      document.getElementById("btn").addEventListener("click", () => {
+        processUserInput(greeting);
+      });
+    </script>
+  </body>
+</html>
